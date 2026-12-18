@@ -2,9 +2,9 @@
 import Script from "next/script";
 import { useEffect } from "react";
 
-// Google Analytics 4 measurement ID (looks like "G-XXXXXXXXXX").
+// Google tag ID for the GA4 property "ferrohubsports.com" (stream "FerroHub Website").
 // Leave empty to turn tracking off.
-export const GA_ID = "";
+export const GA_ID = "GTM-MJ9QBZMR";
 
 declare global {
   interface Window {
@@ -32,12 +32,11 @@ export default function GoogleAnalytics() {
 
   return (
     <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      <Script src={`https://www.googletagmanager.com/gtm.js?id=${GA_ID}`} strategy="afterInteractive" />
       <Script id="ga4-init" strategy="afterInteractive">
         {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', '${GA_ID}');`}
+gtag('js', new Date());`}
       </Script>
     </>
   );

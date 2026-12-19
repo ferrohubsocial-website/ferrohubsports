@@ -11,9 +11,9 @@ const locations = [
     maps: "https://maps.google.com/?q=FerroHub+Sports+Millers+Road+Vasanth+Nagar+Bengaluru",
     image: "/images/courts-empty.jpg",
     platforms: [
-      { name: "Playo", url: "https://go.playo.app/PLAYOO/dk2IC", color: "bg-ferro-orange" },
-      { name: "Hudle", url: "https://hudle.in/venues/ferrohub-sports-millers/131566", color: "bg-ferro-blue" },
-      { name: "District", url: "https://link.district.in/DSTRKT/0wke607m", color: "bg-ferro-surface border border-white/10" },
+      { name: "Playo", url: "https://go.playo.app/PLAYOO/dk2IC", color: "bg-playo" },
+      { name: "Hudle", url: "https://hudle.in/venues/ferrohub-sports-millers/131566", color: "bg-hudle border border-white/20" },
+      { name: "District", url: "https://link.district.in/DSTRKT/0wke607m", color: "bg-district" },
     ],
   },
   {
@@ -23,8 +23,8 @@ const locations = [
     maps: "https://maps.google.com/?q=FerroHub+Sports+Budigere+Cross+Bengaluru",
     image: "/images/courts-wide.jpg",
     platforms: [
-      { name: "Playo", url: "https://playo.co/venues/budigere-cross-bengaluru/ferrohub-sports-budigere-cross-old-madras-road-bengaluru", color: "bg-ferro-orange" },
-      { name: "District", url: "https://link.district.in/DSTRKT/3zepuj27", color: "bg-ferro-surface border border-white/10" },
+      { name: "Playo", url: "https://playo.co/venues/budigere-cross-bengaluru/ferrohub-sports-budigere-cross-old-madras-road-bengaluru", color: "bg-playo" },
+      { name: "District", url: "https://link.district.in/DSTRKT/3zepuj27", color: "bg-district" },
     ],
   },
 ];
@@ -98,7 +98,7 @@ export default function BookPage() {
                         href={p.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`${p.color} text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-between hover:opacity-90 transition-opacity`}
+                        className={`${p.color} text-white font-bold py-3.5 px-6 rounded-xl flex items-center justify-between hover:brightness-110 transition`}
                       >
                         <span>{p.name}</span>
                         <ExternalLink size={18} />

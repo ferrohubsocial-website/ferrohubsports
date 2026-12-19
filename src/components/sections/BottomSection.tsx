@@ -61,13 +61,13 @@ export default function BottomSection() {
                   <span className="underline underline-offset-2">Vasanth Nagar, Bengaluru</span>
                 </a>
                 <div className="space-y-2.5">
-                  <a href="https://go.playo.app/PLAYOO/dk2IC" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-orange text-white font-bold py-3 px-5 rounded-xl hover:opacity-90 transition-opacity text-sm">
+                  <a href="https://go.playo.app/PLAYOO/dk2IC" target="_blank" rel="noopener noreferrer" className="bg-playo flex items-center justify-between text-white font-bold py-3 px-5 rounded-xl transition text-sm hover:brightness-110">
                     <span>Playo</span><ExternalLink size={16} />
                   </a>
-                  <a href="https://hudle.in/venues/ferrohub-sports-millers/131566" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-blue text-white font-bold py-3 px-5 rounded-xl hover:opacity-90 transition-opacity text-sm">
+                  <a href="https://hudle.in/venues/ferrohub-sports-millers/131566" target="_blank" rel="noopener noreferrer" className="bg-hudle border border-white/20 flex items-center justify-between text-white font-bold py-3 px-5 rounded-xl transition text-sm hover:brightness-110">
                     <span>Hudle</span><ExternalLink size={16} />
                   </a>
-                  <a href="https://link.district.in/DSTRKT/0wke607m" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-black text-white font-bold py-3 px-5 rounded-xl border border-white/10 hover:border-ferro-orange/30 transition-colors text-sm">
+                  <a href="https://link.district.in/DSTRKT/0wke607m" target="_blank" rel="noopener noreferrer" className="bg-district flex items-center justify-between text-white font-bold py-3 px-5 rounded-xl transition text-sm hover:brightness-110">
                     <span>District</span><ExternalLink size={16} />
                   </a>
                 </div>
@@ -94,10 +94,10 @@ export default function BottomSection() {
                   <span className="underline underline-offset-2">Budigere Cross, East Bengaluru</span>
                 </a>
                 <div className="space-y-2.5">
-                  <a href="https://playo.co/venues/budigere-cross-bengaluru/ferrohub-sports-budigere-cross-old-madras-road-bengaluru" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-orange text-white font-bold py-3 px-5 rounded-xl hover:opacity-90 transition-opacity text-sm">
+                  <a href="https://playo.co/venues/budigere-cross-bengaluru/ferrohub-sports-budigere-cross-old-madras-road-bengaluru" target="_blank" rel="noopener noreferrer" className="bg-playo flex items-center justify-between text-white font-bold py-3 px-5 rounded-xl transition text-sm hover:brightness-110">
                     <span>Playo</span><ExternalLink size={16} />
                   </a>
-                  <a href="https://link.district.in/DSTRKT/3zepuj27" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-black text-white font-bold py-3 px-5 rounded-xl border border-white/10 hover:border-ferro-orange/30 transition-colors text-sm">
+                  <a href="https://link.district.in/DSTRKT/3zepuj27" target="_blank" rel="noopener noreferrer" className="bg-district flex items-center justify-between text-white font-bold py-3 px-5 rounded-xl transition text-sm hover:brightness-110">
                     <span>District</span><ExternalLink size={16} />
                   </a>
                 </div>

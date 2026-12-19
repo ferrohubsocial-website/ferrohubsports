@@ -24,13 +24,13 @@ export default function Hero() {
         {/* Booking buttons */}
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5, delay: 0.4 }} className="flex flex-col gap-4">
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
-            <a href="https://go.playo.app/PLAYOO/dk2IC" target="_blank" rel="noopener noreferrer" className="bg-ferro-orange text-white font-bold px-7 py-3.5 rounded-lg text-base hover:bg-ferro-orange/90 transition-all hover:scale-105">
+            <a href="https://go.playo.app/PLAYOO/dk2IC" target="_blank" rel="noopener noreferrer" className="bg-playo text-white font-bold px-7 py-3.5 rounded-lg text-base transition-all hover:scale-105 hover:brightness-110">
               Book on Playo
             </a>
-            <a href="https://hudle.in/venues/ferrohub-sports-millers/131566" target="_blank" rel="noopener noreferrer" className="bg-white/10 backdrop-blur text-white font-bold px-7 py-3.5 rounded-lg text-base border border-white/20 hover:bg-white/20 transition-all">
+            <a href="https://hudle.in/venues/ferrohub-sports-millers/131566" target="_blank" rel="noopener noreferrer" className="bg-hudle border border-white/20 text-white font-bold px-7 py-3.5 rounded-lg text-base transition-all hover:scale-105 hover:brightness-110">
               Book on Hudle
             </a>
-            <a href="https://link.district.in/DSTRKT/0wke607m" target="_blank" rel="noopener noreferrer" className="bg-white/10 backdrop-blur text-white font-bold px-7 py-3.5 rounded-lg text-base border border-white/20 hover:bg-white/20 transition-all">
+            <a href="https://link.district.in/DSTRKT/0wke607m" target="_blank" rel="noopener noreferrer" className="bg-district text-white font-bold px-7 py-3.5 rounded-lg text-base transition-all hover:scale-105 hover:brightness-110">
               Book on District
             </a>
           </div>

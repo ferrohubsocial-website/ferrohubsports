@@ -18,6 +18,10 @@ const config: Config = {
           surface: "#1E1E1E",
           offwhite: "#F5F2EB",
         },
+        // Booking partner brand colours (taken from each partner's own website)
+        playo: "#00B562",
+        hudle: "#0B2443",
+        district: "#5815FD",
       },
       fontFamily: {
         heading: ["'Plus Jakarta Sans'", "sans-serif"],

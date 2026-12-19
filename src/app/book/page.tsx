@@ -11,7 +11,7 @@ const locations = [
     maps: "https://maps.google.com/?q=FerroHub+Sports+Millers+Road+Vasanth+Nagar+Bengaluru",
     image: "/images/courts-empty.jpg",
     platforms: [
-      { name: "Playo", url: "https://playo.co/venues/bengaluru/ferrohub-sports-millers-road-vasanth-nagar-bengaluru", color: "bg-ferro-orange" },
+      { name: "Playo", url: "https://go.playo.app/PLAYOO/dk2IC", color: "bg-ferro-orange" },
       { name: "Hudle", url: "https://hudle.in/venues/ferrohub-sports-millers/131566", color: "bg-ferro-blue" },
       { name: "District", url: "https://link.district.in/DSTRKT/0wke607m", color: "bg-ferro-surface border border-white/10" },
     ],

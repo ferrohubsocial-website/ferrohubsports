@@ -61,7 +61,7 @@ export default function BottomSection() {
                   <span className="underline underline-offset-2">Vasanth Nagar, Bengaluru</span>
                 </a>
                 <div className="space-y-2.5">
-                  <a href="https://playo.co/venues/bengaluru/ferrohub-sports-millers-road-vasanth-nagar-bengaluru" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-orange text-white font-bold py-3 px-5 rounded-xl hover:opacity-90 transition-opacity text-sm">
+                  <a href="https://go.playo.app/PLAYOO/dk2IC" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-orange text-white font-bold py-3 px-5 rounded-xl hover:opacity-90 transition-opacity text-sm">
                     <span>Playo</span><ExternalLink size={16} />
                   </a>
                   <a href="https://hudle.in/venues/ferrohub-sports-millers/131566" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-ferro-blue text-white font-bold py-3 px-5 rounded-xl hover:opacity-90 transition-opacity text-sm">

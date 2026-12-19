@@ -53,7 +53,7 @@ export default function Footer() {
             </div>
             <h4 className="text-sm font-bold uppercase tracking-wider text-ferro-offwhite mt-6 mb-3">Book a Court</h4>
             <div className="space-y-2">
-              <a href="https://playo.co/venues/bengaluru/ferrohub-sports-millers-road-vasanth-nagar-bengaluru" target="_blank" rel="noopener noreferrer" className="block text-sm text-ferro-orange hover:text-ferro-orange/80 transition-colors font-medium">Playo →</a>
+              <a href="https://go.playo.app/PLAYOO/dk2IC" target="_blank" rel="noopener noreferrer" className="block text-sm text-ferro-orange hover:text-ferro-orange/80 transition-colors font-medium">Playo →</a>
               <a href="https://hudle.in/venues/ferrohub-sports-millers/131566" target="_blank" rel="noopener noreferrer" className="block text-sm text-ferro-orange hover:text-ferro-orange/80 transition-colors font-medium">Hudle →</a>
               <a href="https://link.district.in/DSTRKT/0wke607m" target="_blank" rel="noopener noreferrer" className="block text-sm text-ferro-orange hover:text-ferro-orange/80 transition-colors font-medium">District →</a>
             </div>
